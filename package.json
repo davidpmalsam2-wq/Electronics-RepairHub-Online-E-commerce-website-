@@ -1,0 +1,1 @@
+{"name": "electronics-repairhub-monorepo","private": true,"version": "0.1.0","workspaces": ["frontend","api","services/*"],"scripts": {"dev": "docker-compose up --build","start": "docker-compose up","build": "echo \"Run builds in each workspace\"","lint": "echo \"Add linting scripts per package\""},"license": "GPL-3.0"}
